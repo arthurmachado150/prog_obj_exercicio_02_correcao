@@ -1,0 +1,15 @@
+{
+  "name": "prog_obj_exercicio_02_correcao",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Arthur Furtado Machado",
+  "license": "MIT",
+  "description": "Programa para cálculo de sólidos geométricos",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}
